@@ -18,10 +18,9 @@
   * [Turkey **Marsala Meatballs**](marsala_meatballs.html)
   * [Chicken **Parmesan**](chicken_parm.html)
   * [Chicken **Pot Pie**](chicken_pot_pie.html)
-  * [**Saffron Chicken** and Rice](saffron_chicken.html)
   * [Chicken and Sausage **Gumbo**](chicken_sausage_gumbo.html)
   * [**Chicken Noodle** Casserole](chicken_caserole.html)
-  * [Chicken Chorizo **Paella**](chicken_chorizo_paella.html)
+  * [Chicken Chorizo **Paella**](chicken_chorizo_paella.html) - [Saffron Chicken and Rice](saffron_chicken.html)
 * Beef
   * [Beef **Stew**](beef_stew.html)
   * [Shepherd's Pie](shepherd_pie.html)
