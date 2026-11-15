@@ -5,12 +5,12 @@
 Purchased  | Pantry Items
 -----------  | ------------
 1/2 cup sour cream | 2oz white wine
-Green onions.      | 4 cups chicken broth
-8 oz egg noodles.  | 2 tsp tomato paste
-3 garlic cloves.   | 2 + 1 tbs butter
-4 tsp sage.        | 2 + 1 tbs flour
-1 onion.           | 
-12 oz mushrooms.   |
+Green onions       | 4 cups chicken broth
+8 oz egg noodles   | 2 tsp tomato paste
+3 garlic cloves    | 2 tbs + 1 tbs butter
+4 tsp sage         | 2 tbs + 1 tbs flour
+1/2 onion          | 
+12 oz mushrooms    |
 1 small pork tenderloin in 1/4" slices |
 4 oz bacon in 1/4" slices              |
 
