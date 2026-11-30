@@ -24,13 +24,13 @@ scallions         | chili garlic sauce
 
 ## Steps
 
-1. Cook noodles, drain and cover with 1 tbs sesame oil, cover
+1. Cook noodles (reserve water)
+2. Drain and cover with 1 tbs sesame oil, cover
 2. Mix sausage seasoning
   3. 1 tbs soy sauce
   4. 1 tbs hoisin
   5. 1 tbs sherry
 3. Mix pasta seasoning
-  4. 4 oz water
   4. 2 tbs peanut sauce
   5. 2 tbs rice wine vinegar
   6. 1 tbs chili garlic paste
@@ -41,7 +41,8 @@ scallions         | chili garlic sauce
 11. Transfer to bowl
 12. Cook garlic, chives whites and pepper flakes until fragrant
 13. Add pasta, pasta seasoning and sausage
-14. Add water to desired consistency
+14. Add ~ 4oz pasta water to desired consistency
+15. Add cornstarch to thicken until sauce sticks to pasta
 14. Add chive greens
 
 
