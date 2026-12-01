@@ -4,7 +4,7 @@ Risotto with Sausage
 
 Ingredients  | Pantry Items
 -----------  | ------------
-2 cups Arborito rice | 1 cup White wine
+2 cups Arborito rice (360g) | 1 cup White wine
 1 Onion              | 6 cups Chicken broth
 1/2 lb Sausage       | 3/4 cup Peas
 1 Garlic clove, minced |

@@ -4,7 +4,7 @@
 
 Purchased         | Pantry Items
 -----------       | ------------
-8 oz sausage      | sesame oil
+8 oz ground pork  | sesame oil
 8 oz bowtie pasta | hoisin sauce
 scallions         | chili garlic sauce
                   | soy sauce
@@ -26,7 +26,7 @@ scallions         | chili garlic sauce
 
 1. Cook noodles (reserve water)
 2. Drain and cover with 1 tbs sesame oil, cover
-2. Mix sausage seasoning
+2. Mix pork seasoning
   3. 1 tbs soy sauce
   4. 1 tbs hoisin
   5. 1 tbs sherry
@@ -36,14 +36,14 @@ scallions         | chili garlic sauce
   6. 1 tbs chili garlic paste
   7. 3 tbs soy sauce
   8. 2 tbs hoisin
-9. Cook sausage
-10. Add sausage seasoning and cook until liquid is evaporated
+9. Cook ground pork
+10. Add pork seasoning and cook until liquid is evaporated
 11. Transfer to bowl
 12. Cook garlic, chives whites and pepper flakes until fragrant
-13. Add pasta, pasta seasoning and sausage
-14. Add ~ 4oz pasta water to desired consistency
+13. Add pasta, pasta seasoning and pork
+14. Add ~ 4oz pasta water
 15. Add cornstarch to thicken until sauce sticks to pasta
-14. Add chive greens
+14. Add onion greens
 
 
 
